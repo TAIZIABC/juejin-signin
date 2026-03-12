@@ -1,0 +1,17 @@
+# 掘金签到 Skill - Git 配置示例
+
+# 重要：不要提交登录状态文件到版本控制
+# 登录状态文件包含敏感的认证信息（cookies、token等）
+juejin-auth.json
+*.auth.json
+
+# Playwright 临时文件
+.playwright-cli/
+
+# 日志文件
+*.log
+
+# 推荐做法：
+# 1. 将 juejin-auth.json 添加到您的 .gitignore 文件
+# 2. 每个用户自己生成登录状态文件
+# 3. 不要分享登录状态文件给他人

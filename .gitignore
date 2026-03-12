@@ -1,0 +1,20 @@
+# 掘金签到 - 敏感文件
+# 登录状态文件包含敏感的认证信息（cookies、token等）
+juejin-auth.json
+*.auth.json
+
+# Playwright 临时文件
+.playwright-cli/
+
+# 日志文件
+*.log
+
+# 快照文件
+snapshot.yaml
+debug.yaml
+
+# macOS
+.DS_Store
+
+# CodeBuddy 本地数据
+.codebuddy/
